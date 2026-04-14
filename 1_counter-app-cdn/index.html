@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>Counter id: {{ counter }} </h1>
+
+        <button @click="Decrement">Decrement -1</button>
+        <button @click="counter++">Increment +1</button>
+    </div>
+</body>
+
+<script>
+    const { createApp, ref } = Vue;
+
+    createApp({
+
+        setup(){
+            const counter = ref(0);
+
+            function Decrement() {
+                counter.value--;
+            }
+
+            return {counter, Decrement}
+        }
+    }).mount('#app')
+
+</script>
+</html>

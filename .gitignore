@@ -1,0 +1,49 @@
+# --- General ---
+.DS_Store
+node_modules
+/dist
+*.local
+
+# --- Vite/Vue 3 Specific ---
+# Build artifacts
+dist/
+dist-*/
+temp/
+*.tmp
+
+# Dependencies
+node_modules/
+.pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Vite cache
+.vite/
+.vite-inspect/
+
+# --- IDEs and Editors ---
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Logs ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Others ---
+.nyc_output
+coverage
+.eslintcache

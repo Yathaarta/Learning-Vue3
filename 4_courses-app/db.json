@@ -1,0 +1,62 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "Vue course",
+      "price": 9.99,
+      "description": "0 to hero Vue course",
+      "bought": false
+    },
+    {
+      "id": "2",
+      "title": "Go course",
+      "price": 9.99,
+      "description": "0 to hero Go course",
+      "bought": false
+    },
+    {
+      "id": "3",
+      "title": "Dart course",
+      "price": 9.99,
+      "description": "0 to hero Dart course",
+      "bought": false
+    },
+    {
+      "id": "4",
+      "title": "React course",
+      "price": 19.99,
+      "description": "0 to hero React course",
+      "bought": false
+    },
+    {
+      "id": "5",
+      "title": "Angular course",
+      "price": 19.99,
+      "description": "0 to hero Angular course",
+      "bought": false
+    },
+    {
+      "id": "6",
+      "title": "Python course",
+      "price": 29.99,
+      "description": "0 to hero Python course",
+      "bought": false
+    }
+  ],
+  "bookings": [
+    {
+      "id": "2",
+      "title": "Go course",
+      "price": 9.99,
+      "description": "0 to hero Go course",
+      "status": "Confirmed"
+    },
+    {
+      "id": "3",
+      "title": "Dart course",
+      "price": 9.99,
+      "description": "0 to hero Dart course",
+      "status": "Confirmed"
+    }
+  ]
+}
