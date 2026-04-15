@@ -3,18 +3,19 @@ import { ref } from 'vue';
 const loading = ref(false);
 const bookings = ref([]);
 
+const API_URL = 'https://69dfe2fe29c070e6597afb64.mockapi.io/bookings';
+
 const fetchBookings = async () => {
-    loading.value=true
+    loading.value = true
     try {
-        const response = await fetch('http://localhost:3001/bookings')
+        const response = await fetch(API_URL)
         bookings.value = await response.json()
     } finally {
-        loading.value=false
+        loading.value = false
     }
 }
 
 const registerCourse = async (course) => {
-
     if (bookings.value.some((b) => b.id === course.id)) {
         alert('course already purchased')
         return
@@ -31,38 +32,35 @@ const registerCourse = async (course) => {
     bookings.value.push(newCourse)
 
     try {
-        const response = await fetch('http://localhost:3001/bookings' , {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({
-            ...newCourse,
-            status: 'Confirmed',
-        }),
+        const response = await fetch(API_URL, { // Changed
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                ...newCourse,
+                status: 'Confirmed',
+            }),
         })
 
         if (response.ok) {
-        const index = bookings.value.findIndex((b) => b.id === newCourse.id)
-        bookings.value[index] = await response.json()
+            const index = bookings.value.findIndex((b) => b.id === newCourse.id)
+            bookings.value[index] = await response.json()
         } else {
-        bookings.value = bookings.value.filter((b) => b.id != newCourse.id)
-        return
+            bookings.value = bookings.value.filter((b) => b.id != newCourse.id)
+            return
         }
-
     } catch (e) {
         console.error(e)
         bookings.value = bookings.value.filter((b) => b.id != newCourse.id)
     }
 }
 
-
 const reportCourse = async (courseId) => {
-
     const index = bookings.value.findIndex((b) => b.id === courseId)
     const toBeDeletedCourse = bookings.value[index]
     bookings.value.splice(index, 1)
 
     try {
-        const response = await fetch(`http://localhost:3001/bookings/${courseId}`, {
+        const response = await fetch(`${API_URL}/${courseId}`, { // Changed
             method: 'DELETE',
         })
 
