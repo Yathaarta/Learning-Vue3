@@ -26,32 +26,32 @@ Here are the 7 projects included in this repository, stepping from fundamental c
 ### 1. Counter App (CDN)
 A basic introduction to Vue.js using a simple CDN script drop-in. This project covers the bare minimum requirements to get Vue running in an HTML file and introduces basic reactivity and click events.
 
-[![View Demo](https://img.shields.io/badge/View_Demo-733131?style=for-the-badge&logo=vercel&logoColor=white)](https://yathaarta.github.io/Learning-CSS/14_DarkWeb-Styled-StaticPage.html)
+[![View Demo](https://img.shields.io/badge/View_Demo-733131?style=for-the-badge&logo=vercel&logoColor=white)](https://learning-vue3-jkmh.vercel.app/)
 
 ### 2. Counter App (CLI/Vite)
 Rebuilding the counter application, but this time utilizing Vite and the Vue CLI. This introduces the standard Single File Component (SFC) structure (`.vue` files) used in modern production environments.
 
-[![View Demo](https://img.shields.io/badge/View_Demo-317369?style=for-the-badge&logo=vercel&logoColor=white)](https://yathaarta.github.io/Learning-CSS/14_DarkWeb-Styled-StaticPage.html)
+[![View Demo](https://img.shields.io/badge/View_Demo-317369?style=for-the-badge&logo=vercel&logoColor=white)](https://learning-vue3-gv8j.vercel.app/)
 
 ### 3. Task Manager (Todo App)
 A fully functional To-Do application diving deep into two-way data binding and list rendering. Features include adding, editing, completing, and removing tasks, filtering via computed properties, and saving state permanently using Local Storage.
 
-[![View Demo](https://img.shields.io/badge/View_Demo-273747?style=for-the-badge&logo=vercel&logoColor=white)](https://yathaarta.github.io/Learning-CSS/14_DarkWeb-Styled-StaticPage.html)
+[![View Demo](https://img.shields.io/badge/View_Demo-273747?style=for-the-badge&logo=vercel&logoColor=white)](https://learning-vue3-wiu1.vercel.app)
 
 ### 4. Courses Hub App
 A complex application focused heavily on component communication. This app demonstrates how to extract reusable UI components (like generic cards and buttons), manage loading/skeleton states, simulate API data fetching, and extract shared logic into composables.
 
-[![View Demo](https://img.shields.io/badge/View_Demo-733E31?style=for-the-badge&logo=vercel&logoColor=white)](https://yathaarta.github.io/Learning-CSS/14_DarkWeb-Styled-StaticPage.html)
+[![View Demo](https://img.shields.io/badge/View_Demo-733E31?style=for-the-badge&logo=vercel&logoColor=white)](https://learning-vue3-vjnx.vercel.app)
 
 ### 5. Pinia Counter
 An introduction to central state management. This project proves why composables aren't always enough for shared data and demonstrates how to configure and use **Pinia** to sync state (like a shopping cart or counter) across completely separate components.
 
-[![View Demo](https://img.shields.io/badge/View_Demo-315D73?style=for-the-badge&logo=vercel&logoColor=white)](https://yathaarta.github.io/Learning-CSS/14_DarkWeb-Styled-StaticPage.html)
+[![View Demo](https://img.shields.io/badge/View_Demo-315D73?style=for-the-badge&logo=vercel&logoColor=white)](https://learning-vue3-221i.vercel.app)
 
 ### 6. Shop Router App
 A dummy e-commerce interface built specifically to learn **Vue Router**. It covers navigating between pages, passing dynamic product IDs in the URL, handling missing paths with a 404 page, and utilizing route guards to bounce unauthenticated users away from an Admin dashboard.
 
-[![View Demo](https://img.shields.io/badge/View_Demo-313773?style=for-the-badge&logo=vercel&logoColor=white)](https://yathaarta.github.io/Learning-CSS/14_DarkWeb-Styled-StaticPage.html)
+[![View Demo](https://img.shields.io/badge/View_Demo-313773?style=for-the-badge&logo=vercel&logoColor=white)](https://learning-vue3-6314.vercel.app)
 
 ### 7. Vue Preferences App
 An advanced settings dashboard that ties complex UI behaviors together. It utilizes `<KeepAlive>` so form data isn't lost when switching tabs, `<Transition>` to smoothly cross-fade between active components, and `<Teleport>` to trigger beautiful, self-dismissing Toast notifications globally.
